@@ -191,7 +191,7 @@ SetFontSize 35
 # -----------------------------------
 Show
 Class "Currency"
-BaseType "Orb of Annulment" "Orb of Chance" "Distilled Isolation" "Distilled Suffering" "Greater Jeweller's Orb" 
+BaseType "Orb of Annulment" "Orb of Chance" "Greater Jeweller's Orb" 
 SetTextColor 218 143 202 255
 SetBorderColor 218 143 202 255
 SetBackgroundColor 146 195 199 155
@@ -205,7 +205,7 @@ SetFontSize 38
 # -----------------------------------
 Show
 Class "Currency"
-BaseType "Exotic" "Exalted Orb" "Distilled Fear" "Distilled Despair" "Exotic Coinage"
+BaseType "Exotic" "Exalted Orb" "Exotic Coinage"
 SetTextColor 0 0 0 255
 SetBorderColor 0 0 0 255
 SetBackgroundColor 218 143 255
@@ -252,7 +252,7 @@ SetBackgroundColor 20 20 0 230
 
 Show
 Class "Currency"
-BaseType "Distilled" "Catalyst" "Essence of" "Omen of"
+BaseType "Catalyst" "Essence of" "Omen of"
 SetTextColor 66 66 110
 SetBorderColor 66 66 110 200
 SetBackgroundColor 125 125 209 230
@@ -444,5 +444,5 @@ DropLevel <= 50
 SetBackgroundColor 0 0 0 125
 
 Show
-BaseType == "Expert Laced Boots"
+
 
